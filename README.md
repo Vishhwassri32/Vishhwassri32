@@ -1,206 +1,42 @@
 <div align="center">
-<h1>👋 Hello, World! I'm Vishwas Srivastava</h1>
-<h3>
-📊 Data Science Undergraduate &nbsp;|&nbsp;
-🤖 Machine Learning Enthusiast &nbsp;|&nbsp;
-📈 Data Analytics &nbsp;|&nbsp;
-🧠 AI Explorer
-</h3>
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=750&lines=Data+Science+%F0%9F%93%8A;Machine+Learning+%F0%9F%A4%96;Data+Analytics+%F0%9F%93%88;Python+%7C+SQL+%7C+Power+BI+%7C+ML;Building+Projects+%F0%9F%9A%80;Always+Learning+%26+Improving+%F0%9F%94%A5" alt="Typing Animation"/>
-</p>
-<br/>
-</div>
----
-<table align="center">
-<tr>
-<td width="38%" align="center" valign="middle">
-### 🧑‍💻 About Me
-🎓 **B.Tech CSE (Data Science)**  
-📚 **Final Year Student**  
-📍 **Lucknow, India**
-<br/>
-📊 Data Analytics  
-🤖 Machine Learning  
-🧠 Artificial Intelligence  
-🐍 Python Development  
-🗃️ SQL & Data Processing  
-<br/>
-<p>
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
-</p>
-</td>
-<td width="62%" valign="middle">
-### 🚀 What I'm Building
 
-| 🎯 Area | 🔧 Focus |
-| :--- | :--- |
-| 📊 Data Analytics | Python • SQL • Power BI • EDA |
-| 🤖 Machine Learning | Scikit-Learn • Predictive Models |
-| 🧠 AI | Recommendation • NLP • AI Apps |
-| 🐍 Programming | Python • DSA • Problem Solving |
-| 🌐 Deployment | Streamlit • Flask |
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,50:0055A4,100:0D6EFD&height=200&section=header&text=Vishwas%20Srivastava&fontSize=46&fontColor=E9F2FF&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20NLP%20%26%20RAG%20Systems&descAlignY=60&descSize=18" width="100%"/>
+
+<!-- Live Activity Graph (auto-updates from your GitHub activity) -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vishhwassri32&bg_color=050811&color=38BDF8&line=0D6EFD&point=E9F2FF&area=true&area_color=0055A4&hide_border=true" width="860" alt="Vishwas Srivastava's GitHub contribution graph" />
 
 <br/>
-> 💡 **"Turning data into insights and ideas into intelligent solutions."**
-</td>
-</tr>
-</table>
+
+<img src="https://img.shields.io/badge/B.Tech%20CSE%20(Data%20Science)-BBDITM%20'27-0055A4?style=flat-square&labelColor=0B1120&color=0D6EFD" alt="education"/>
+<img src="https://img.shields.io/badge/Focus-ML%20%7C%20RAG%20%7C%20Explainable%20AI-0055A4?style=flat-square&labelColor=0B1120&color=0284C7" alt="focus"/>
+<img src="https://img.shields.io/badge/Location-Lucknow%2C%20India-0055A4?style=flat-square&labelColor=0B1120&color=38BDF8" alt="location"/>
+
 <br/>
----
-<h2 align="center">🚀 Featured Projects</h2>
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-### 🚆 Indian Railway Delay Analysis
-<p>
-📊 Data analysis project exploring railway delays,
-patterns and operational insights using Python,
-Pandas and visualization.
-</p>
-<p align="center">
-<a href="https://github.com/Vishhwassri32/indian-railway-delay-analysis">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
-</p>
-</td>
-<td width="50%" valign="top">
-### 🏏 WPL Performance Analytics
-<p>
-📈 Sports analytics project analyzing player and
-team performance using data processing,
-analytics and visualization.
-</p>
-<p align="center">
-<a href="https://github.com/Vishhwassri32/WPL-Performance-Analytics-System">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
-</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-### 🛒 E-Commerce Analysis
-<p>
-📊 Exploratory data analysis focused on sales,
-customer behavior and business insights.
-</p>
-<p align="center">
-<a href="https://github.com/Vishhwassri32/ecommerce_-analysis">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
-</p>
-</td>
-<td width="50%" valign="top">
-### 📚 BookWise AI
-<p>
-🤖 Machine-learning based book recommendation
-system using recommendation and similarity techniques.
-</p>
-<p align="center">
-<a href="https://github.com/Vishhwassri32/-BookWise-AI-Book-Recommendation-System">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
-</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-### 🎓 AI Student Predictor
-<p>
-🧠 Machine learning project using preprocessing,
-feature engineering and predictive modeling.
-</p>
-<p align="center">
-<a href="https://github.com/Vishhwassri32/ai-student-predictor">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
-</p>
-</td>
-<td width="50%" valign="top">
-### 🏠 Property Price Predictor
-<p>
-📈 Regression-based machine learning project
-for predicting property prices.
-</p>
-<p align="center">
-<a href="https://github.com/Vishhwassri32/property_price_predictor">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
-</p>
-</td>
-</tr>
-</table>
+
+<a href="https://github.com/Vishhwassri32"><img src="https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge&logo=github&logoColor=white&labelColor=050811&color=0D6EFD" /></a>
+<a href="https://www.linkedin.com/in/srivastavavishwas1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=050811&color=0055A4" /></a>
+<a href="https://www.kaggle.com/vishwassrivastava1"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=050811&color=0284C7" /></a>
+<a href="mailto:srivastavavishwas60@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050811&color=1D4ED8" /></a>
+
 <br/>
-<p align="center">
-<a href="https://github.com/Vishhwassri32?tab=repositories">
-<img src="https://img.shields.io/badge/🔎%20VIEW%20ALL%20REPOSITORIES-36BCF7?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
----
-<h2 align="center">🛠️ Tech Toolbox</h2>
-<div align="center">
-### 💻 Languages
-<img src="https://skillicons.dev/icons?i=python,mysql,java,html,css,git,github,vscode"/>
-<br/><br/>
-### 🤖 AI / Machine Learning
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/NLP-412991?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge"/>
-<br/><br/>
-### 📊 Data Analytics
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<br/><br/>
-### 🌐 Development & Tools
-<img src="https://skillicons.dev/icons?i=streamlit,flask,jupyter"/>
+
+<img src="https://komarev.com/ghpvc/?username=Vishhwassri32&style=flat-square&color=0D6EFD&label=Profile+Views" />
+<img src="https://img.shields.io/github/followers/Vishhwassri32?style=flat-square&labelColor=0B1120&color=0055A4&label=Followers" />
+<img src="https://img.shields.io/github/stars/Vishhwassri32?style=flat-square&labelColor=0B1120&color=38BDF8&label=Stars" />
+
 </div>
----
-<h2 align="center">📚 Currently Learning</h2>
-<p align="center">
-<img src="https://img.shields.io/badge/DSA-FF6B6B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Advanced%20SQL-4479A1?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-F7931E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Deep%20Learning-FF6F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NLP-8E44AD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge"/>
-</p>
----
-<h2 align="center">🎯 Career Focus</h2>
-<p align="center">
-📊 <b>Data Analyst</b>
-&nbsp;&nbsp; • &nbsp;&nbsp;
-📈 <b>Data Scientist</b>
-&nbsp;&nbsp; • &nbsp;&nbsp;
-🤖 <b>ML Engineer</b>
-&nbsp;&nbsp; • &nbsp;&nbsp;
-🧠 <b>AI Engineer</b>
-</p>
----
-<h2 align="center">📫 Let's Connect</h2>
-<p align="center">
-<a href="https://github.com/Vishhwassri32">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/srivastavavishwas/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://www.kaggle.com/vishwassrivastava1">
-<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-</a>
-</p>
+
 <br/>
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=Vishhwassri32&label=PROFILE%20VIEWS&style=for-the-badge" alt="Profile Views"/>
-</p>
-<br/>
-<div align="center">
-### 💡 Building • Learning • Analyzing • Improving 🚀
-⭐ **Thanks for visiting my profile!**
-</div>
+
+## 🔮 About Me
+
+<img align="right" width="320" src="https://skillicons.dev/icons?i=python,mysql,flask,git&theme=dark" />
+
+I'm a **Data Science & Machine Learning Engineer** (B.Tech CSE — Data Science, Class of 2027 at BBDITM, Lucknow) who builds end-to-end, explainable AI systems — from raw feature pipelines to deployed web applications.
+
+My work sits at the intersection of **predictive modeling**, **retrieval-augmented generation (RAG)**, and **interactive analytics**: I use Python, SQL, and Scikit-learn/XGBoost to train calibrated models, SHAP and FinBERT to make predictions interpretable, and Flask or Streamlit to ship live tools users can actually test.
+
+```yaml
+role: Data Scientist & ML Engineer
+focus: [Predictive Modeling, RAG & LLM Pipelines, Explainable AI (SHAP), BI Dashboards]
+mindset: "Models only create value when their reasoning is transparent and deployed."
