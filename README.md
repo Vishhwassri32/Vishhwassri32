@@ -1,9 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,50:0055A4,100:0D6EFD&height=200&section=header&text=Vishwas%20Srivastava&fontSize=46&fontColor=E9F2FF&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20NLP%20%26%20RAG%20Systems&descAlignY=60&descSize=18" width="100%"/>
+# Vishwas Srivastava
 
-<!-- Live Activity Graph (auto-updates from your GitHub activity) -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vishhwassri32&bg_color=050811&color=38BDF8&line=0D6EFD&point=E9F2FF&area=true&area_color=0055A4&hide_border=true" width="860" alt="Vishwas Srivastava's GitHub contribution graph" />
+**Data Science · Machine Learning · NLP & RAG Systems · Explainable AI**
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=B.Tech+CSE+(Data+Science)+%7C+BBDITM+Lucknow+'27;Building+Explainable+ML%2C+RAG+%26+Analytics+Systems;Python+%7C+SQL+%7C+Scikit-learn+%7C+XGBoost+%7C+SHAP+%7C+Gemini+API" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -26,11 +27,11 @@
 
 </div>
 
-<br/>
+---
 
 ## 🔮 About Me
 
-<img align="right" width="320" src="https://skillicons.dev/icons?i=python,mysql,flask,git&theme=dark" />
+<img align="right" width="280" src="https://skillicons.dev/icons?i=python,mysql,flask,git&theme=dark" />
 
 I'm a **Data Science & Machine Learning Engineer** (B.Tech CSE — Data Science, Class of 2027 at BBDITM, Lucknow) who builds end-to-end, explainable AI systems — from raw feature pipelines to deployed web applications.
 
